@@ -1,2 +1,2 @@
-item, quantity, price (AUD)
+part, qty, unit_price, link
 test, 1, 5
